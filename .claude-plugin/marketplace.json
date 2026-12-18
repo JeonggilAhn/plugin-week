@@ -1,0 +1,11 @@
+{
+  "name": "week-recap",
+  "owner": { "name": "week-recap" },
+  "plugins": [
+    {
+      "name": "week-recap",
+      "source": "./",
+      "description": "주간 회고 (Notion·Notion 캘린더 → 터미널 + 카카오톡 나와의 채팅)"
+    }
+  ]
+}

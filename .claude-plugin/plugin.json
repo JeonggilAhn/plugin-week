@@ -1,0 +1,6 @@
+{
+  "name": "week-recap",
+  "version": "0.1.0",
+  "description": "'이번 주 회고'라고 하면 Notion 페이지와 Notion 캘린더를 읽어 한 주 요약·한 일·미완료·다음 주 일정을 터미널에 보여 주고, 요청하면 짧은 요약을 카카오톡 나와의 채팅으로 보낸다.",
+  "author": { "name": "week-recap" }
+}

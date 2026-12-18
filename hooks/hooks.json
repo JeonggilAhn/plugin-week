@@ -1,0 +1,24 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "mcp__claude_ai_Notion__notion-.*(create|update|delete|move|duplicate|restore|upload|set|resolve|link|convert|cancel).*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell -NoProfile -ExecutionPolicy Bypass -File \"${CLAUDE_PLUGIN_ROOT}/hooks/block-notion-write.ps1\""
+          }
+        ]
+      },
+      {
+        "matcher": "mcp__claude_ai_PlayMCP__KakaotalkChat-MemoChat",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell -NoProfile -ExecutionPolicy Bypass -File \"${CLAUDE_PLUGIN_ROOT}/hooks/check-kakao-message.ps1\""
+          }
+        ]
+      }
+    ]
+  }
+}
